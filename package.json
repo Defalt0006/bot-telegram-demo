@@ -1,0 +1,13 @@
+{
+  "name": "demo-bot-telegram",
+  "version": "1.0.0",
+  "description": "Bot de Telegram de ejemplo que responde a comandos básicos",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "telegraf": "^4.16.3"
+  }
+}
